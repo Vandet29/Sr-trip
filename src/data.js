@@ -13,5 +13,5 @@ export const places = [
   { category: "visit", name: "Theam's Gallery", time: "Day 2, 09:00", image: "theam's-gallery.jpg", placeId: "ChIJR5UKaxwXEDERKHaqgiG2Pdg" },
   { category: "visit", name: "Angkor National Museum", time: "Day 2, 11:00", image: "museum.jpg", placeId: "ChIJn8MGzAwXEDER469lVTwERp8" },
   { category: "visit", name: "Pub Street", time: "Day 2, 19:00", image: "pub-street.jpg", placeId: "ChIJ9Vw0ZWUXEDER6lQnAxPmNIs" },
-  { category: "food", name: "MINA Gelato", time: "Day 2, 20:00", image: "mina-gelato.jpg", placeId: "ChIJyw4yNQAXEDERlGiyNHWbung" },
+  { category: "food", name: "MINA Gelato", time: "Day 2, 20:00", image: "mima-gelato.jpg", placeId: "ChIJyw4yNQAXEDERlGiyNHWbung" },
 ];
