@@ -1,9 +1,42 @@
 @import "tailwindcss";
 
+@theme {
+  --animate-rise: rise 0.55s cubic-bezier(0.2, 0.7, 0.2, 1) backwards;
+
+  @keyframes rise {
+    from { opacity: 0; translate: 0 24px; }
+  }
+}
+
 html { scroll-behavior: smooth; color-scheme: dark; }
 body { background: var(--color-slate-950); color: white; }
-section { scroll-margin-top: 5rem; }
+
+/* Light mode */
+:root[data-theme="light"] {
+  color-scheme: light;
+  --color-slate-950: #f1f5f9;
+  --color-slate-900: #ffffff;
+  --color-slate-400: #64748b;
+  --color-slate-300: #475569;
+  --color-cyan-400: #0e7490;
+  --color-cyan-300: #155e75;
+}
+:root[data-theme="light"] body { color: #0f172a; }
+:root[data-theme="light"] article:not(:hover) { --tw-ring-color: #e2e8f0; }
+
+/* The photo header stays dark in light mode */
+:root[data-theme="light"] header {
+  --color-slate-950: #020617;
+  --color-slate-900: #0f172a;
+  --color-slate-300: #cbd5e1;
+  --color-cyan-400: oklch(78.9% 0.154 211.53);
+  color: white;
+}
 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
+  *, *::before, *::after {
+    animation: none !important;
+    transition: none !important;
+  }
 }
